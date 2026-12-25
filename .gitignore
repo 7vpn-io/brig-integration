@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+*.json
+!remnawave/brig.android.json

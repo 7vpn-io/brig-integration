@@ -1,0 +1,90 @@
+{
+  "name": "Brig",
+  "blocks": [
+    {
+      "title": {
+        "en": "App Installation",
+        "fa": "نصب برنامه",
+        "fr": "Installation de l'application",
+        "ru": "Установка приложения",
+        "zh": "应用安装"
+      },
+      "buttons": [
+        {
+          "link": "https://play.google.com/store/apps/details?id=io.brig.client&referrer=utm_source%3Dremnawave%26utm_medium%3Dsubpage%26utm_campaign%3Dbrig_android",
+          "text": {
+            "en": "Open in Google Play",
+            "fa": "باز کردن در Google Play",
+            "fr": "Ouvrir dans Google Play",
+            "ru": "Открыть в Google Play",
+            "zh": "在 Google Play 打开"
+          },
+          "type": "external",
+          "svgIconKey": "ExternalLink"
+        }
+      ],
+      "svgIconKey": "DownloadIcon",
+      "description": {
+        "en": "Install Brig from Google Play, then return to this page",
+        "ru": "Установите Brig из Google Play и вернитесь на эту страницу",
+        "zh": "从 Google Play 安装 Brig，然后返回此页面",
+        "fr": "Installez Brig depuis Google Play, puis revenez sur cette page",
+        "fa": "برنامه Brig را از Google Play نصب کنید و به این صفحه برگردید"
+      },
+      "svgIconColor": "cyan"
+    },
+    {
+      "title": {
+        "en": "Add Subscription",
+        "fa": "اضافه کردن اشتراک",
+        "fr": "Ajout de l'abonnement",
+        "ru": "Добавление подписки",
+        "zh": "添加订阅"
+      },
+      "buttons": [
+        {
+          "link": "brig://import/{{SUBSCRIPTION_LINK}}",
+          "text": {
+            "en": "Add Subscription",
+            "fa": "اضافه کردن اشتراک",
+            "fr": "Ajouter l'abonnement",
+            "ru": "Добавить подписку",
+            "zh": "添加订阅"
+          },
+          "type": "subscriptionLink",
+          "svgIconKey": "Plus"
+        }
+      ],
+      "svgIconKey": "CloudDownload",
+      "description": {
+        "en": "Use the button below. Check the provider’s domain in Brig and confirm the import. If the app does not open, copy the subscription link and paste it in Brig",
+        "ru": "Нажмите кнопку ниже. В Brig проверьте домен провайдера и подтвердите загрузку. Если приложение не открылось, скопируйте ссылку на подписку и вставьте её в Brig",
+        "zh": "点击下方按钮，在 Brig 中核对服务商域名并确认导入。如果应用未打开，请复制订阅链接并粘贴到 Brig 中",
+        "fr": "Appuyez sur le bouton ci-dessous. Vérifiez le domaine du fournisseur dans Brig et confirmez l’importation. Si l’application ne s’ouvre pas, copiez le lien d’abonnement et collez-le dans Brig",
+        "fa": "روی دکمه زیر بزنید. در Brig دامنه سرویس‌دهنده را بررسی و وارد کردن اشتراک را تأیید کنید. اگر برنامه باز نشد، پیوند اشتراک را کپی و در Brig جای‌گذاری کنید"
+      },
+      "svgIconColor": "cyan"
+    },
+    {
+      "title": {
+        "en": "Connect and use",
+        "fa": "متصل شوید و استفاده کنید",
+        "fr": "Connexion et utilisation",
+        "ru": "Подключение и использование",
+        "zh": "连接并使用"
+      },
+      "buttons": [],
+      "svgIconKey": "Check",
+      "description": {
+        "en": "Choose a server in Brig, connect and approve the VPN request from Android",
+        "ru": "Выберите сервер в Brig, нажмите «Подключить VPN» и разрешите Android создать VPN-соединение",
+        "zh": "在 Brig 中选择服务器并连接，然后允许 Android 建立 VPN 连接",
+        "fr": "Choisissez un serveur dans Brig, connectez-vous et acceptez la demande de connexion VPN sur Android",
+        "fa": "در Brig یک سرور انتخاب کنید، وصل شوید و درخواست اتصال VPN را در Android تأیید کنید"
+      },
+      "svgIconColor": "teal"
+    }
+  ],
+  "featured": false,
+  "svgIconKey": "Brig"
+}
